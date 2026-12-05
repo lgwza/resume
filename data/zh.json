@@ -1,0 +1,178 @@
+{
+  "ui": {
+    "lang": "zh-CN",
+    "toolbarLabel": "页面工具",
+    "switch": {
+      "label": "English",
+      "title": "切换到英文版本"
+    },
+    "print": {
+      "label": "打印 / PDF",
+      "title": "打印当前页面或导出为 PDF"
+    },
+    "sections": {
+      "education": "教育背景",
+      "interests": "研究方向",
+      "publications": "科研成果",
+      "projects": "科研项目",
+      "awards": "获奖荣誉",
+      "skills": "技能"
+    },
+    "footer": "© 2026 王赵安 · 最后更新于 2026 年 12 月"
+  },
+  "basics": {
+    "name": "王赵安",
+    "authorNames": ["Zhaoan Wang", "王赵安"],
+    "photo": "assets/myself.jpg",
+    "photoAlt": "王赵安的个人照片",
+    "summary": "我 2023 年本科毕业于北京航空航天大学数学科学学院，2026 年硕士毕业于清华大学网络科学与网络空间研究院，师从刘莹研究员。曾发表论文 4 篇。曾于 2021 年获 ACM-ICPC 程序设计竞赛亚洲区域赛金奖。曾于华为云，美团实习。现就职于华为，担任软件开发工程师，从事VRP网络设备的相关开发工作。",
+    "contacts": [
+      {
+        "label": "邮箱",
+        "value": "wza23@tsinghua.org.cn",
+        "href": "mailto:wza23@tsinghua.org.cn"
+      },
+      {
+        "label": "主页",
+        "value": "resume.lgwza.top",
+        "href": "https://resume.lgwza.top"
+      },
+      {
+        "label": "学术主页",
+        "value": "Google Scholar",
+        "href": "https://scholar.google.com/citations?user=i1zqh5gAAAAJ&hl=zh-CN"
+      },
+      {
+        "label": "GitHub",
+        "value": "github.com/lgwza",
+        "href": "https://github.com/lgwza"
+      }
+    ]
+  },
+  "education": [
+    {
+      "period": "2023.09 – 2026.06",
+      "degree": "清华大学 · 工学硕士 · 网络空间安全",
+      "detail": "导师：刘莹研究员"
+    },
+    {
+      "period": "2019.09 – 2023.06",
+      "degree": "北京航空航天大学 · 理学学士 · 统计学"
+    }
+  ],
+  "interests": [
+    "大语言模型推理",
+    "高效注意力机制",
+    "检索增强生成",
+    "模型评测与可信性",
+    "长文本理解"
+  ],
+  "publications": [
+    {
+      "year": "2026",
+      "title": "Do Not Fall Into the Trap: Efficiently Discovering IPv6 Fully Responsive Prefixes in the Wild",
+      "authors": "Lin He, Chentian Wei, Daguo Cheng, Qilei Yin, Boran Jin, Zhaoan Wang, Xiaoteng Pan, Sixu Zhou, Ying Liu, Shenglin Zhang, Fuchao Tan, Wenmao Liu",
+      "venue": "ToN 2026",
+      "tags": ["CCF-A"],
+      "links": [
+        {
+          "label": "Paper",
+          "href": "https://ieeexplore.ieee.org/abstract/document/11616620"
+        }
+      ]
+    },
+    {
+      "year": "2026",
+      "title": "Divide, Predict, Conquer: Adaptive Internet-wide Service Discovery with Limited Seeds",
+      "authors": "Daguo Cheng, Zedong Jia, Ying Liu, Lin He, Le Gai, Chao He, Jiuzhou Zhang, Chentian Wei, Jiasheng Zhou, Zhaoan Wang",
+      "venue": "INFOCOM 2026",
+      "tags": ["CCF-A"],
+      "links": [
+        {
+          "label": "Paper",
+          "href": "https://ieeexplore.ieee.org/abstract/document/11571703"
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "title": "APCC: Enabling Reliable IPv6 Covert Communication with Aliased Prefixes",
+      "authors": "Zhaoan Wang, Lin He, Daguo Cheng, Ying Liu",
+      "venue": "IWQoS 2025",
+      "tags": ["CCF-B"],
+      "links": [
+        {
+          "label": "Paper",
+          "href": "https://ieeexplore.ieee.org/abstract/document/11143455"
+        },
+        {
+          "label": "Code",
+          "href": "https://github.com/lgwza/APCC"
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "title": "Luori: Active probing and evaluation of internet-wide ipv6 fully responsive prefixes",
+      "authors": "Daguo Cheng, Lin He, Chentian Wei, Qilei Yin, Boran Jin, Zhaoan Wang, Xiaoteng Pan, Sixu Zhou, Ying Liu, Shenglin Zhang, Fuchao Tan, Wenmao Liu",
+      "venue": "ICNP 2024",
+      "tags": ["CCF-B"],
+      "links": [
+        {
+          "label": "Paper",
+          "href": "https://ieeexplore.ieee.org/abstract/document/10858548"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "period": "2023 – 2025",
+      "name": "面向长文本理解的高效大模型推理方法",
+      "role": "国家自然科学基金面上项目 · 主要参与者",
+      "description": "负责动态 KV 缓存与稀疏注意力模块的设计与实现，在 128K 上下文下将推理显存占用降低 42%。"
+    },
+    {
+      "period": "2021 – 2023",
+      "name": "企业级检索增强问答系统",
+      "role": "校企合作项目 · 算法负责人",
+      "description": "设计并落地检索增强生成流水线，负责召回、重排与事实校验模块，线上回答准确率提升 12%。"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2024",
+      "title": "研究生国家奖学金",
+      "issuer": "教育部"
+    },
+    {
+      "year": "2024",
+      "title": "清华大学“未来学者”奖学金",
+      "issuer": "清华大学"
+    },
+    {
+      "year": "2023",
+      "title": "中国计算语言学大会（CCL）最佳学生论文奖",
+      "issuer": "中国中文信息学会"
+    },
+    {
+      "year": "2019",
+      "title": "浙江省优秀毕业生",
+      "issuer": "浙江省教育厅"
+    }
+  ],
+  "skills": [
+    {
+      "label": "编程语言",
+      "items": "Python, C++, CUDA, JavaScript"
+    },
+    {
+      "label": "框架与工具",
+      "items": "PyTorch, Hugging Face Transformers, DeepSpeed, vLLM, LaTeX"
+    },
+    {
+      "label": "语言能力",
+      "items": "中文（母语）；英语（CET-6，可进行学术写作与报告）"
+    }
+  ]
+}

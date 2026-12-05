@@ -1,0 +1,195 @@
+{
+  "ui": {
+    "lang": "en",
+    "toolbarLabel": "Page tools",
+    "switch": {
+      "label": "中文",
+      "title": "Switch to Chinese"
+    },
+    "print": {
+      "label": "Print / PDF",
+      "title": "Print this page or export it as PDF"
+    },
+    "sections": {
+      "education": "Education",
+      "interests": "Research Interests",
+      "publications": "Publications",
+      "projects": "Research Projects",
+      "awards": "Honors & Awards",
+      "skills": "Skills"
+    },
+    "footer": "© 2026 Mingyuan Zhang · Last updated December 2026"
+  },
+  "basics": {
+    "name": "Mingyuan Zhang",
+    "authorNames": ["Zhaoan Wang", "王赵安"],
+    "title": "Ph.D. Candidate · Artificial Intelligence & Natural Language Processing",
+    "affiliation": "Department of Computer Science and Technology, Tsinghua University",
+    "photo": "assets/myself.jpg",
+    "photoAlt": "Portrait of Mingyuan Zhang",
+    "summary": "My research focuses on efficient inference and trustworthy evaluation of large language models, aiming to improve reasoning efficiency and factual consistency under limited compute. I have published 5 papers at venues including ACL, EMNLP and NeurIPS, 3 of them as first author.",
+    "contacts": [
+      {
+        "label": "Email",
+        "value": "mingyuan.zhang@example.com",
+        "href": "mailto:mingyuan.zhang@example.com"
+      },
+      {
+        "label": "Homepage",
+        "value": "mingyuan.example.com",
+        "href": "https://mingyuan.example.com"
+      },
+      {
+        "label": "Scholar",
+        "value": "Google Scholar",
+        "href": "https://scholar.google.com/"
+      },
+      {
+        "label": "GitHub",
+        "value": "github.com/mingyuan",
+        "href": "https://github.com/"
+      },
+      {
+        "label": "Location",
+        "value": "Haidian District, Beijing, China"
+      }
+    ]
+  },
+  "education": [
+    {
+      "period": "2019.09 – 2025.06",
+      "degree": "Ph.D. in Computer Science",
+      "school": "Tsinghua University",
+      "detail": "Advisor: Prof. Jianguo Li · GPA 3.9/4.0 · Natural Language Processing"
+    },
+    {
+      "period": "2015.09 – 2019.06",
+      "degree": "B.Eng. in Computer Science",
+      "school": "Zhejiang University",
+      "detail": "Outstanding Graduate · GPA 3.8/4.0 · National Scholarship"
+    }
+  ],
+  "interests": [
+    "LLM Inference",
+    "Efficient Attention",
+    "Retrieval-Augmented Generation",
+    "Model Evaluation & Trustworthiness",
+    "Long-Context Understanding"
+  ],
+  "publications": [
+    {
+      "year": "2025",
+      "title": "EfficientKV: Dynamic KV Cache Compression for Long-Context Inference",
+      "authors": "M. Zhang, L. Wang, X. Chen",
+      "venue": "ACL 2025",
+      "note": "Oral",
+      "tags": ["First Author", "CCF-A"],
+      "links": [
+        {
+          "label": "PDF",
+          "href": "https://example.com/paper/efficientkv"
+        },
+        {
+          "label": "Code",
+          "href": "https://github.com/"
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "title": "Retrieval-Augmented Factual Decoding for Large Language Models",
+      "authors": "M. Zhang, Y. Zhao, J. Li",
+      "venue": "EMNLP 2024",
+      "tags": ["First Author", "CCF-B"],
+      "links": [
+        {
+          "label": "PDF",
+          "href": "https://example.com/paper/rafd"
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "title": "CLongQA: A Benchmark for Chinese Long-Form Question Answering",
+      "authors": "L. Wang, M. Zhang, X. Chen, J. Li",
+      "venue": "NeurIPS 2024 Datasets & Benchmarks",
+      "tags": ["Co-first Author", "CCF-A"],
+      "links": [
+        {
+          "label": "Dataset",
+          "href": "https://example.com/dataset/clongqa"
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "title": "Learning to Route: Learnable Sparse Attention Routing",
+      "authors": "M. Zhang, X. Chen",
+      "venue": "ICLR 2023",
+      "tags": ["First Author", "CCF-A"],
+      "links": [
+        {
+          "label": "PDF",
+          "href": "https://example.com/paper/learning-to-route"
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "title": "Cross-Lingual Retrieval-Augmented Generation for Low-Resource Settings",
+      "authors": "Y. Zhao, M. Zhang, L. Wang",
+      "venue": "EMNLP 2023 Findings",
+      "tags": ["Second Author", "CCF-B"]
+    }
+  ],
+  "projects": [
+    {
+      "period": "2023 – 2025",
+      "name": "Efficient LLM Inference for Long-Text Understanding",
+      "role": "National Natural Science Foundation of China · Key Contributor",
+      "description": "Designed and implemented dynamic KV cache and sparse attention modules, reducing inference memory by 42% at a 128K context length."
+    },
+    {
+      "period": "2021 – 2023",
+      "name": "Enterprise Retrieval-Augmented QA System",
+      "role": "University–Industry Collaboration · Algorithm Lead",
+      "description": "Built the retrieval-augmented generation pipeline and led the retrieval, re-ranking and factual verification modules, improving online answer accuracy by 12%."
+    }
+  ],
+  "awards": [
+    {
+      "year": "2024",
+      "title": "National Scholarship for Graduate Students",
+      "issuer": "Ministry of Education"
+    },
+    {
+      "year": "2024",
+      "title": "Future Scholar Fellowship",
+      "issuer": "Tsinghua University"
+    },
+    {
+      "year": "2023",
+      "title": "Best Student Paper Award",
+      "issuer": "China Conference on Computational Linguistics (CCL)"
+    },
+    {
+      "year": "2019",
+      "title": "Outstanding Graduate of Zhejiang Province",
+      "issuer": "Zhejiang Provincial Department of Education"
+    }
+  ],
+  "skills": [
+    {
+      "label": "Programming",
+      "items": "Python, C++, CUDA, JavaScript"
+    },
+    {
+      "label": "Frameworks & Tools",
+      "items": "PyTorch, Hugging Face Transformers, DeepSpeed, vLLM, LaTeX"
+    },
+    {
+      "label": "Languages",
+      "items": "Chinese (native), English (CET-6; academic writing and presentations)"
+    }
+  ]
+}
